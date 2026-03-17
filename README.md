@@ -1,8 +1,10 @@
-# RL Scaffold Demo
+# Demostrating contextual bandits for scaffolds in the tower of Hanoi
 
 A browser-based demo exploring how reinforcement learning can guide adaptive scaffolding in an educational game. A Tower of Hanoi puzzle serves as the task environment, and an RL agent selects scaffold interventions (hints, reminders, Socratic probes) in real time. An optional Ollama/phi3 connection generates natural language; without it, built-in fallback responses are used.
 
 Two agent modes are available via a UI dropdown: a Thompson Sampling contextual bandit (default, sample-efficient) and a PPO deep RL agent (for simulation/research).
+
+See the demo: https://nise.github.io/hanoi-tower-bandits/
 
 ## Open concerns
 
